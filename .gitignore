@@ -1,0 +1,11 @@
+# Build artifacts
+build/
+
+# Kernel header junctions (local machine-specific)
+link/
+
+# IDE / temp
+.DS_Store
+*.swp
+*.swo
+nul
